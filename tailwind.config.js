@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: [],
+  content: [], // <-- ESTO ESTÁ VACÍO Y ES EL PROBLEMA
   theme: {
     extend: {},
   },
